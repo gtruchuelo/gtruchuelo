@@ -25,4 +25,4 @@ To leverage my engineering background and current studies in AI to create impact
 Feel free to explore my repositories to know more about my projects and interests! Don't hesitate to connect or collaborate with me.
 
 ---
-🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/) and [Twitter](https://twitter.com/)!
+🔗 Connect with me on [LinkedIn](www.linkedin.com/in/guillermo-truchuelo-mariscal-4b51b6316)
